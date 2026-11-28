@@ -166,6 +166,24 @@ We've fixed Scene Animation `Script` tracks created for prefab objects to store 
 
 ## Changelog
 
+### Version 1.13.7015.2 - 28 November 2026
+
+Contributors: mafiesto4, dolphineye74
+
+PRs merged: 2
+
+* Fix shadow maps resolution popping artifacts
+* Fix sun shadows artifacts when using `UpdateRate` of `0`
+* Fix `PixelFormatSampler::SampleLinear` bug on non-rectangle textures
+* Fix occlusion culling when using camera-relative rendering
+* Fix UI Canvas Scaler regression on point transformation
+* Fix leaking gamma removal flag in `Render2D`
+* Fix Volumetric Fog jitter when not using temporal AA
+* Fix `RectPack` split node with padding bug
+* Fix hidden tree structure after search gets cleared
+* Fix crash in networking on object remapping table collision
+* Fix crash in Editor hot-reload with .NET 11
+
 ### Version 1.13.7014.1 - 4 November 2026
 
 Contributors: mafiesto4, meet-brad-ch, GoaLitiuM, cNori, xxSeys1, ItsMrClockwork, fibref
