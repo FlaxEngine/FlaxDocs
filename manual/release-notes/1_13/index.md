@@ -174,7 +174,7 @@ PRs merged: 2
 
 * Fix shadow maps resolution popping artifacts
 * Fix sun shadows artifacts when using `UpdateRate` of `0`
-* Fix `PixelFormatSampler::SampleLinear` bug on non-rectangle textures
+* Fix `PixelFormatSampler::SampleLinear` bug on non-rectangular textures
 * Fix occlusion culling when using camera-relative rendering
 * Fix UI Canvas Scaler regression on point transformation
 * Fix leaking gamma removal flag in `Render2D`
