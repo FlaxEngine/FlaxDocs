@@ -306,6 +306,7 @@
 ## [Audio Clip](audio/audio-clip.md)
 ## [Audio Source](audio/audio-source.md)
 ## [Audio Listener](audio/audio-listener.md)
+## [Audio Input](audio/audio-input.md)
 ## [Audio Settings](audio/audio-settings.md)
 
 # [Navigation](navigation/index.md)

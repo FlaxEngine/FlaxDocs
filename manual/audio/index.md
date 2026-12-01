@@ -13,5 +13,5 @@ Flax supports audio features including 3D spatialized audio, compression, stream
 * [Audio Clip](audio-clip.md)
 * [Audio Source](audio-source.md)
 * [Audio Listener](audio-listener.md)
+* [Audio Input](audio-input.md)
 * [Audio Settings](audio-settings.md)
-
