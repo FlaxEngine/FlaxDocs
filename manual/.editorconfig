@@ -1,0 +1,31 @@
+root = true
+
+[*]
+end_of_line = crlf
+insert_final_newline = true
+charset = utf-8
+
+# Markdown files
+[*.md]
+indent_style = space
+indent_size = 4
+
+# C++ files
+[*.{cpp,c,h,hpp}]
+indent_style = space
+indent_size = 4
+
+# C# files
+[*.cs]
+indent_style = space
+indent_size = 4
+
+# Shader files
+[*.{hlsl,shader}]
+indent_style = space
+indent_size = 4
+
+# Python files
+[*.py]
+indent_style = space
+indent_size = 4
