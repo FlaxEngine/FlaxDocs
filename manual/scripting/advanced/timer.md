@@ -10,19 +10,20 @@ Destroy repeating timers when they are no longer needed. Destroying stops future
 
 ## Example
 
-
 # [C#](#tab/code-csharp)
 ```cs
-private Timer _timer;
+private Timer _timer; // Handle to a timer (uint)
 
 private void StartCooldown()
 {
-    _timer = Timer.Create(ActivateAbility, 2.0f); // One shot.
+    // One shot afetr 2 seconds
+    _timer = Timer.Create(ActivateAbility, 2.0f);
 }
 
 private void StartRepeatingAction()
 {
-    _timer = Timer.Create(ApplyEffect, 1.0f, 0.5f); // Repeats every 0.5 seconds.
+    // Repeats every 0.5 seconds (starts after 1s)
+    _timer = Timer.Create(ApplyEffect, 1.0f, 0.5f);
 }
 
 private void StopAction()
@@ -34,26 +35,29 @@ private void StopAction()
 ```cpp
 #include "Engine/Scripting/Timer.h"
 
-Timer _timer;
+Timer _timer; // Handle to a timer (uint32)
 
 void StartCooldown()
 {
+    // One shot after 2 seconds
     _timer = Timer::Create([this]()
     {
         ActivateAbility();
-    }, 2.0f); // One shot after 2 seconds.
+    }, 2.0f);
 }
 
 void StartRepeatingAction()
 {
+    // Repeats every 0.5 seconds (starts after 1s)
     _timer = Timer::Create([this]()
     {
         ApplyEffect();
-    }, 1.0f, 0.5f); // First action after 1 second, then every 0.5 seconds.
+    }, 1.0f, 0.5f);
 }
 
 void StopAction()
 {
+    // Cancels the timer
     Timer::Destroy(_timer);
 }
 ```
