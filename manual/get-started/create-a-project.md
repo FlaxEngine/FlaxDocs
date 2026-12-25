@@ -18,7 +18,7 @@ Now it's time to [learn about the Flax Editor](editor.md)...
 
 ### Project from command line
 
-An alternative way to create a new project without using the Flax Launcher is to run the Flax Editor executable with `-new -project <new_project_path>` to create a new project inside of the specified folder.
+An alternative way to create a new project without using the Flax Launcher is to run the Flax Editor executable with `-new -project=<new_project_path>` to create a new project inside of the specified folder.
 
 <div class="frontpage">
 
