@@ -72,7 +72,7 @@ To learn more about command line switches see the [command line access page](../
 Example command line to run Editor with custom options:
 
 ```
-./FlaxEditor -project "<project-path>" -std -nvidia
+./FlaxEditor -project="<project-path>" -std -nvidia
 ```
 
 ## Run the Editor
@@ -82,7 +82,7 @@ The Editor is located in `Binaries/Editor/Linux/Development/FlaxEditor`.
 To run the editor, Flax needs to know the path of the folder that contains the project files:
 
 ```
-./FlaxEditor -project <"project-path">
+./FlaxEditor -project=<"project-path">
 ``` 
 
 In case you don't specify a project path, a windows will appear asking you to indicate where the `flax-proj` file is located.
@@ -105,7 +105,7 @@ To help you start using Flax pick the latest Flax Samples from [https://github.c
 To create a new project, first you need to create a new folder that will contain the project files. Then, run Flax Editor executable as follows:
 
 ```
-./FlaxEditor -new -project <"new_project_path">
+./FlaxEditor -new -project=<"new_project_path">
 ``` 
 This will create a new project inside the specified folder. The Editor will generate a project template and open it.
 
